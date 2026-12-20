@@ -1,5 +1,6 @@
 - [Boondi Ladoo](https://github.com/paramraghavan/cookbook/blob/master/snacks/boondi-laddu.md)
 - [Kaju Katli](http://htmlpreview.github.io/?https://github.com/paramraghavan/cookbook/blob/master/snacks/kaju-katli.html)
+- [Indian Milk Cake (Alwar Ka Mawa)](milk-cake.md)
 - [Peanut Ladoo](https://github.com/paramraghavan/cookbook/blob/master/snacks/peanut-ladoo.md)
 - [Coconut Burfi](https://github.com/paramraghavan/cookbook/blob/master/snacks/coconut-burfi.md)
 - [Ribbon Pakoda](https://github.com/paramraghavan/cookbook/blob/master/snacks/ribbon-pakoda.md)
